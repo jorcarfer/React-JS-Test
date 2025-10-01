@@ -2,13 +2,18 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
-import Boton from './components/Boton'
-import Lista from './components/ListaEstudiantes'
-import Estudiantes from './components/Estudiante'
+import Boton from './components/Clase 3/Boton'
+import Lista from './components/Clase 3/ListaEstudiantes'
+import Estudiantes from './components/Clase 3/Estudiante'
 import Listadoprops from './components/Listado'
 import Footer from './components/Footer'
 import Header from  './components/Header'
 import Main from './components/Main'
+import BotonEst from './components/Clase 3/BotonEstado'
+import Formulario from './components/Clase 4/FormularioControlado'
+import FormularioControlado from './components/Clase 4/FormularioControlado'
+import Carrito from './components/Clase 4/Carrito'
+import Clicker from './components/Clase 5/Clicker'
 
 
 function App() {
@@ -36,6 +41,10 @@ function App() {
          
           Edit <code>src/App.jsx</code> and save to test HMR
         </p>
+        <Carrito/>
+        <Clicker/>
+        <FormularioControlado/>
+        <BotonEst />
         <Estudiantes />
         <Lista nombre="Mister" edad="68"/>
         <Lista nombre="OM7" edad="70"/>
