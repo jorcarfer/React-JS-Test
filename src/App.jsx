@@ -5,12 +5,11 @@ import './App.css'
 import Boton from './components/Clase 3/Boton'
 import Lista from './components/Clase 3/ListaEstudiantes'
 import Estudiantes from './components/Clase 3/Estudiante'
-import Listadoprops from './components/Listado'
+import Listadoprops from './components/Clase 3/Listado'
 import Footer from './components/Footer'
 import Header from  './components/Header'
 import Main from './components/Main'
 import BotonEst from './components/Clase 3/BotonEstado'
-import Formulario from './components/Clase 4/FormularioControlado'
 import FormularioControlado from './components/Clase 4/FormularioControlado'
 import Carrito from './components/Clase 4/Carrito'
 import Clicker from './components/Clase 5/Clicker'
@@ -49,7 +48,7 @@ function App() {
         <Lista nombre="Mister" edad="68"/>
         <Lista nombre="OM7" edad="70"/>
         <Boton />
-         <Listadoprops />
+        <Listadoprops />
       </div>
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
